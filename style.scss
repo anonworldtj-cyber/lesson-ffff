@@ -1,0 +1,180 @@
+$color-1: #F0F0F0;
+$color-2: #F28B64;
+$color-3: #fff;
+$color-4: #000;
+$color-5: #00000040;
+$color-6: #5290EA;
+$padding1: 30px 100px;
+$padding2: 20px 30px;
+$padding3: 10px 20px;
+$padding4: 15px 40px;
+$p-b: (
+    p-b1: 20px 40px,
+    p-b2: 20px 30px,
+    p-b3: 10px 20px,
+    p-b4: 10px 15px,
+);
+$sizes: (
+    s-1: 60px,
+    s-2: 24px,
+    s-3: 20px,
+    s-4: 18px,
+);
+* {
+    font-family: "Open Sans" sans-serif;
+    margin: 0;
+}
+$displays: flex, inline-block, block, inline;
+$justifys: space-between, space-evenly, center, space-around, start;
+$aligns: start, end, center;
+@each $display in $displays {
+    .#{$display} {
+        display: $display;
+    } 
+}
+@each $justify in $justifys {
+    .#{$justify} {
+        justify-content: $justify;
+    } 
+}
+@each $align in $aligns {
+    .c#{$align} {
+        align-items: $align;
+    }  
+}
+@for $i from 1 through 10 {
+    .gap-#{$i} {
+        gap: $i * 10px;
+    }
+}
+@mixin button($pd) {
+    background-color: $color-1;
+    color: $color-3;
+    font-size: map-get($sizes , s-3);
+    border: none;
+    border-radius: 30px;
+    padding: $pd;
+}
+header  {
+    padding: $padding1;
+    p {
+        font-size: map-get($sizes, s-2 );
+        font-weight: bold;
+    }
+}
+@mixin button {
+    background-color: $color-2;
+    padding: $padding4;
+    font-size: map-get($sizes, s-4 );
+    color: $color-3;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+}
+.main1 {
+    padding: $padding1;
+    h1 {
+        font-size: map-get($sizes, s-1 );
+        position: relative;
+        z-index: 3;
+    }
+    p {
+        font-size: map-get($sizes, s-3 );
+        position: relative;
+        z-index: 3;
+    }
+    .button {
+        margin-top: 20px;
+        button {
+            @include button();
+        }
+    }
+    img {
+        position: relative;
+        z-index: 3;
+    }
+    .right {
+        position: relative;
+        z-index: 3;
+
+    }
+}
+.main2 {
+    padding: $padding1;
+    background-image: url(./bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 400px;
+    position: relative;
+    top: -500px;
+    z-index: 1;
+}
+.main3 {
+    padding: $padding1;
+    margin-top: -400px;
+    h1 {
+        margin-bottom: 30px;
+    }
+    .box1 {
+        background-color: $color-5;
+        border-radius: 10px;
+        h2 {
+            transform: rotate(450deg);
+        }
+    }
+    .box2 {
+        background-color: $color-2;
+        border-radius: 10px;
+        h2 {
+            transform: rotate(450deg);
+        }
+    }
+    .box3 {
+        background-color: $color-6;
+        border-radius: 10px;
+        h2 {
+            transform: rotate(450deg);
+        }
+    }
+    .img2 {
+        background-color: $color-3;
+        padding-top: 20px;
+        padding-left: 100px;
+    }
+    .img3 {
+        width: 250px;
+        height: 400px;
+    }
+}
+.main4 {
+    padding: $padding1;
+    text-align: justify;
+    .left {
+        h1 {
+            position: relative;
+            top: -150px;
+            left: 50px;
+        }
+    }
+    h1 {
+        font-size: map-get($sizes, s-1 );
+    }
+    .button {
+        margin-top: 20px;
+        button {
+            @include button();
+        }
+    }
+}
+footer {
+    height: 200px;
+    h1 {
+        font-size: map-get($sizes, s-1 );
+    }
+    .img4 {
+        width: 800px;
+        height: 200px;
+        margin-left: -100px;
+        margin-top: 5px;
+    }
+}

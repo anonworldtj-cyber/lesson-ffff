@@ -1,0 +1,221 @@
+* {
+  font-family: "Open Sans" sans-serif;
+  margin: 0;
+}
+
+.flex {
+  display: flex;
+}
+
+.inline-block {
+  display: inline-block;
+}
+
+.block {
+  display: block;
+}
+
+.inline {
+  display: inline;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.space-evenly {
+  justify-content: space-evenly;
+}
+
+.center {
+  justify-content: center;
+}
+
+.space-around {
+  justify-content: space-around;
+}
+
+.start {
+  justify-content: start;
+}
+
+.cstart {
+  align-items: start;
+}
+
+.cend {
+  align-items: end;
+}
+
+.ccenter {
+  align-items: center;
+}
+
+.gap-1 {
+  gap: 10px;
+}
+
+.gap-2 {
+  gap: 20px;
+}
+
+.gap-3 {
+  gap: 30px;
+}
+
+.gap-4 {
+  gap: 40px;
+}
+
+.gap-5 {
+  gap: 50px;
+}
+
+.gap-6 {
+  gap: 60px;
+}
+
+.gap-7 {
+  gap: 70px;
+}
+
+.gap-8 {
+  gap: 80px;
+}
+
+.gap-9 {
+  gap: 90px;
+}
+
+.gap-10 {
+  gap: 100px;
+}
+
+header {
+  padding: 30px 100px;
+}
+header p {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.main1 {
+  padding: 30px 100px;
+}
+.main1 h1 {
+  font-size: 60px;
+  position: relative;
+  z-index: 3;
+}
+.main1 p {
+  font-size: 20px;
+  position: relative;
+  z-index: 3;
+}
+.main1 .button {
+  margin-top: 20px;
+}
+.main1 .button button {
+  background-color: #F28B64;
+  padding: 15px 40px;
+  font-size: 18px;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+}
+.main1 img {
+  position: relative;
+  z-index: 3;
+}
+.main1 .right {
+  position: relative;
+  z-index: 3;
+}
+
+.main2 {
+  padding: 30px 100px;
+  background-image: url(./bg.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 400px;
+  position: relative;
+  top: -500px;
+  z-index: 1;
+}
+
+.main3 {
+  padding: 30px 100px;
+  margin-top: -400px;
+}
+.main3 h1 {
+  margin-bottom: 30px;
+}
+.main3 .box1 {
+  background-color: rgba(0, 0, 0, 0.2509803922);
+  border-radius: 10px;
+}
+.main3 .box1 h2 {
+  transform: rotate(450deg);
+}
+.main3 .box2 {
+  background-color: #F28B64;
+  border-radius: 10px;
+}
+.main3 .box2 h2 {
+  transform: rotate(450deg);
+}
+.main3 .box3 {
+  background-color: #5290EA;
+  border-radius: 10px;
+}
+.main3 .box3 h2 {
+  transform: rotate(450deg);
+}
+.main3 .img2 {
+  background-color: #fff;
+  padding-top: 20px;
+  padding-left: 100px;
+}
+.main3 .img3 {
+  width: 250px;
+  height: 400px;
+}
+
+.main4 {
+  padding: 30px 100px;
+  text-align: justify;
+}
+.main4 .left h1 {
+  position: relative;
+  top: -150px;
+  left: 50px;
+}
+.main4 h1 {
+  font-size: 60px;
+}
+.main4 .button {
+  margin-top: 20px;
+}
+.main4 .button button {
+  background-color: #F28B64;
+  padding: 15px 40px;
+  font-size: 18px;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+}
+
+footer {
+  height: 200px;
+}
+footer h1 {
+  font-size: 60px;
+}
+footer .img4 {
+  width: 800px;
+  height: 200px;
+  margin-left: -100px;
+  margin-top: 5px;
+}/*# sourceMappingURL=style.css.map */
